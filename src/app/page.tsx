@@ -1,7 +1,7 @@
 export default function Home() {
     return (
-        <main className="container mx-auto flex flex-col gap-4 p-6">
-            <h1 className="font-bold text-2xl">Hello, world.</h1>
+        <main className="ui:container ui:mx-auto ui:flex ui:flex-col ui:gap-4 ui:p-6">
+            <h1 className="ui:font-bold ui:text-2xl">Hello, world.</h1>
         </main>
     )
 }

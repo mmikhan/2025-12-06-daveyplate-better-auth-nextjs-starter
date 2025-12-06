@@ -16,14 +16,14 @@ export default async function AuthPage({
     const { path } = await params
 
     return (
-        <main className="container flex grow flex-col items-center justify-center gap-4 self-center p-4 md:p-6">
+        <main className="ui:container ui:flex ui:grow ui:flex-col ui:items-center ui:justify-center ui:gap-4 ui:self-center ui:p-4 ui:md:p-6">
             <AuthView path={path} />
 
             {!["callback", "sign-out"].includes(path) && (
-                <p className="w-3xs text-center text-muted-foreground text-xs">
+                <p className="ui:w-3xs ui:text-center ui:text-muted-foreground ui:text-xs">
                     By continuing, you agree to our{" "}
                     <Link
-                        className="text-warning underline"
+                        className="ui:text-warning ui:underline"
                         href="/terms"
                         target="_blank"
                     >
@@ -31,7 +31,7 @@ export default async function AuthPage({
                     </Link>{" "}
                     and{" "}
                     <Link
-                        className="text-warning underline"
+                        className="ui:text-warning ui:underline"
                         href="/privacy"
                         target="_blank"
                     >

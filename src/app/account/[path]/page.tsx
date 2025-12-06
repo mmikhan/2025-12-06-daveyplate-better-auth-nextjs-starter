@@ -15,12 +15,12 @@ export default async function AccountPage({
     const { path } = await params
 
     return (
-        <main className="container self-center p-4 md:p-6">
+        <main className="ui:container ui:self-center ui:p-4 ui:md:p-6">
             <AccountView
                 path={path}
                 classNames={{
                     sidebar: {
-                        base: "sticky top-20"
+                        base: "ui:sticky ui:top-20"
                     }
                 }}
             />

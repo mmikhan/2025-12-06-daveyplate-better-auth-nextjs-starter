@@ -37,7 +37,7 @@ export default function RootLayout({
     return (
         <html lang="en" suppressHydrationWarning>
             <body
-                className={`${geistSans.variable} ${geistMono.variable} flex min-h-svh flex-col antialiased`}
+                className={`${geistSans.variable} ${geistMono.variable} ui:flex ui:min-h-svh ui:flex-col ui:antialiased`}
             >
                 <Providers>
                     <Header />

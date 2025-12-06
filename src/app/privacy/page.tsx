@@ -1,7 +1,7 @@
 export default function PrivacyPage() {
     return (
-        <main className="container flex flex-col gap-4 self-center p-4 text-sm md:p-6">
-            <h1 className="font-bold text-2xl">Privacy Policy</h1>
+        <main className="ui:container ui:flex ui:flex-col ui:gap-4 ui:self-center ui:p-4 ui:text-sm ui:md:p-6">
+            <h1 className="ui:font-bold ui:text-2xl">Privacy Policy</h1>
 
             <p>Last updated: September 22, 2025</p>
 

@@ -6,10 +6,10 @@ import { Button } from "./ui/button"
 
 export function Header() {
     return (
-        <header className="sticky top-0 z-50 flex h-12 justify-between border-b bg-background/60 px-safe-or-4 backdrop-blur md:h-14 md:px-safe-or-6">
+        <header className="ui:sticky ui:top-0 ui:z-50 ui:flex ui:h-12 ui:justify-between ui:border-b ui:bg-background/60 ui:px-safe-or-4 ui:backdrop-blur ui:md:h-14 ui:md:px-safe-or-6">
             <Link href="/" className="flex items-center gap-2">
                 <svg
-                    className="size-5"
+                    className="ui:size-5"
                     fill="none"
                     height="45"
                     viewBox="0 0 60 45"
@@ -34,7 +34,7 @@ export function Header() {
                     <Button
                         variant="outline"
                         size="icon"
-                        className="size-8 rounded-full"
+                        className="ui:size-8 ui:rounded-full"
                     >
                         <GitHubIcon />
                     </Button>
